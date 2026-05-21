@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11806.211 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArchitectureDiagramAnalyzer", "ArchitectureDiagramAnalyzer.csproj", "{B6092890-DC27-EF94-68C5-F86C8135EF9F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B6092890-DC27-EF94-68C5-F86C8135EF9F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6092890-DC27-EF94-68C5-F86C8135EF9F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6092890-DC27-EF94-68C5-F86C8135EF9F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6092890-DC27-EF94-68C5-F86C8135EF9F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9F0A7B29-F8EA-49ED-99A9-5C6B41833435}
+	EndGlobalSection
+EndGlobal

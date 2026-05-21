@@ -1,0 +1,33 @@
+@{
+    ViewData["Title"] = "Nova análise";
+}
+
+<h1 class="h3 mb-3">Nova análise de diagrama</h1>
+
+<div class="row">
+    <div class="col-lg-7">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <form asp-action="Upload" method="post" enctype="multipart/form-data">
+                    @Html.AntiForgeryToken()
+                    <div asp-validation-summary="All" class="text-danger"></div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Arquivo do diagrama</label>
+                        <input type="file" name="file" class="form-control" accept=".png,.jpg,.jpeg,.webp,.pdf" required />
+                        <div class="form-text">Formatos aceitos: PNG, JPG, WEBP ou PDF. Tamanho máximo: 7 MB.</div>
+                    </div>
+
+                    <button class="btn btn-primary">Enviar e analisar</button>
+                    <a asp-action="Index" class="btn btn-outline-secondary">Voltar</a>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-5">
+        <div class="alert alert-warning">
+            <strong>Importante:</strong> configure a chave da IA antes de utilizar o sistema:
+            <code>GEMINI_API_KEY</code>
+        </div>
+    </div>
+</div>
